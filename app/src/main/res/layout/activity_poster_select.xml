@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".PosterSelectActivity">
+
+    <TextView
+        android:id="@+id/tvSelectPosterTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Selecciona un Póster"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/tvSelectPosterTitle"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <GridLayout
+            android:id="@+id/gridLayoutPosters"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:alignmentMode="alignMargins"
+            android:columnOrderPreserved="false">
+
+            <ImageView
+                android:id="@+id/ivPosterOrigen"
+                android:layout_width="140dp"
+                android:layout_height="200dp"
+                android:layout_margin="12dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/poster_origen"
+                android:clickable="true"
+                android:focusable="true"
+                android:contentDescription="Origen" />
+
+            <ImageView
+                android:id="@+id/ivPosterPadrino"
+                android:layout_width="140dp"
+                android:layout_height="200dp"
+                android:layout_margin="12dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/poster_padrino"
+                android:clickable="true"
+                android:focusable="true"
+                android:contentDescription="El Padrino" />
+
+            <ImageView
+                android:id="@+id/ivPosterMatrix"
+                android:layout_width="140dp"
+                android:layout_height="200dp"
+                android:layout_margin="12dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/poster_matrix"
+                android:clickable="true"
+                android:focusable="true"
+                android:contentDescription="Matrix" />
+
+            <ImageView
+                android:id="@+id/ivPosterInterestelar"
+                android:layout_width="140dp"
+                android:layout_height="200dp"
+                android:layout_margin="12dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/poster_interestelar"
+                android:clickable="true"
+                android:focusable="true"
+                android:contentDescription="Interstellar" />
+
+            <ImageView
+                android:id="@+id/ivPosterGladiator"
+                android:layout_width="140dp"
+                android:layout_height="200dp"
+                android:layout_margin="12dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/poster_gladiator"
+                android:clickable="true"
+                android:focusable="true"
+                android:contentDescription="Gladiator" />
+
+            <ImageView
+                android:id="@+id/ivPosterPlaceholder"
+                android:layout_width="140dp"
+                android:layout_height="200dp"
+                android:layout_margin="12dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/poster_placeholder"
+                android:clickable="true"
+                android:focusable="true"
+                android:contentDescription="Placeholder" />
+
+        </GridLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
